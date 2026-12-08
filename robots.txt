@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://domgotov.online
+Sitemap: https://domgotov.online/sitemap.xml
